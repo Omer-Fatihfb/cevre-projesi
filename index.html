@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Çevre Kirliliği Analizi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🌍 Çevre Kirliliği Analizi</h1>
+        <p class="desc">
+            Yüklediğiniz görselin çevreye olan etkisi
+            yapay zekâ ile analiz edilir.
+        </p>
+
+        <label class="upload-btn">
+            📷 Fotoğraf Yükle
+            <input type="file" id="imageUpload" accept="image/*" hidden>
+        </label>
+
+        <img id="preview">
+
+        <div id="results"></div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
